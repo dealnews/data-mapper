@@ -25,7 +25,7 @@ class ConstraintException extends \DealNews\Constraints\ConstraintException {
      *
      * @param string          $property The property which generated the exception
      * @param mixed           $value    The invalid value
-     * @param string          $expected A human friendly explination of the expected value
+     * @param string          $expected A human friendly explanation of the expected value
      * @param string          $example  A human friendly example of valid values
      * @param integer         $code     A unique code for this thrown exception
      * @param \Throwable|null $previous A previously thrown exception which was caught
