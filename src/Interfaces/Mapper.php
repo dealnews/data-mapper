@@ -13,7 +13,7 @@ interface Mapper {
     /**
      * Loads an object from the storage system
      *
-     * @param  int|string    $id Primay key id of the object to load
+     * @param  int|string    $id Primary key id of the object to load
      * @return null|object
      * @throws \Error
      */
@@ -22,7 +22,7 @@ interface Mapper {
     /**
      * Loads multiple objects from the storage system
      *
-     * @param  array    $ids Array of primay key ids of the objects to load
+     * @param  array    $ids Array of primary key ids of the objects to load
      * @return null|array
      * @throws \Error
      */
@@ -55,7 +55,7 @@ interface Mapper {
     /**
      * Deletes an object from the storage system
      *
-     * @param  int|string    $id Primay key id of the object to delete
+     * @param  int|string    $id Primary key id of the object to delete
      * @return boolean
      * @throws \Error
      */
